@@ -36,17 +36,21 @@
         padding-right: 24px;
         margin-left: 0; 
         margin-right: 0;
+        display: flex;
     }
 
     .page-header {
         color: #2E2F42;
-       
-        
+        border-bottom: 1px solid #e7e9fc;
+        display: flex;
+        margin: 0 auto;
+        padding: 0 15px;
     }
 
     .page-nav {
         color: #2E2F42;
-        display: block;
+        display: flex;
+        align-items: center;
     }
 
     .main-logo {
@@ -57,7 +61,7 @@
         letter-spacing: 0.03em;
         line-height: 1.17;
         text-transform: uppercase;
-        
+        margin-right: 76px;
     }
     
     .main-logo-part {
@@ -71,23 +75,20 @@
         
     }
 
-    .text-logo {
-        
-        font-family: 'Raleway', sans-serif;
-        letter-spacing: -0.03em;
-        line-height: 1.17
-    }
-
     .nav-list {
         font-weight: 500;
         font-size: 16px;
-        
+        display: flex;
+        gap: 40px;
+
     }
 
     .nav-list-items {
         font-size: 16px;
         line-height: 1.5;
         letter-spacing: 0.02em;
+        padding: 24px 0;
+
     }
 
     .nav-link {
@@ -98,17 +99,28 @@
     .nav-link:focus {
         color: #404bbf;
     }
+
     .address-list {
         color: #434455;
         font-weight: 400;
-        font-style: normal
+        font-style: normal;
+        padding: 24px 0;
+        
     }
 
-    
+    .address-list-items{
+        display: flex;
+        gap: 40px;
+    }
+
     .address-list-items a{
         color: #434455;
         line-height: 1.5;
         letter-spacing: 0.02em;
+        display: flex;
+    }
+    .address-link{
+        display: flex;
     }
 
     .address-link:hover,
@@ -121,18 +133,38 @@
         line-height: 1.07;
         text-align: center;
         letter-spacing: 0.02em;
-
+        
     }
 
+    .section-hero > .container {
+        display: block;
+        align-items: center;
+        align-content: center;
+    }
+
+    .title-hero {
+        font-weight: 700;
+        font-size: 56px;
+        color: #ffffff;
+        letter-spacing: 0.02em;
+        padding: 188px 0;
+        max-width: 496px;
+        margin: auto;
+    }
     .hero-button{
         background-color: #4D5AE5;
-        
+        display: block;
         color: #ffffff;
         font-weight: 500;
         letter-spacing: -0.04em;
         line-height: 1.5;
         letter-spacing: 0.04em;
         cursor: pointer;
+        min-width: 169px;
+        height: 56px;
+        border: none;
+        border-radius: 4px;
+        margin: auto;
     }
 
     .hero-button:hover,
@@ -140,23 +172,31 @@
         background-color: #404BBF;
     }
 
-    .title-hero {font-weight: 700;
-        font-size: 56px;
-        color: #ffffff;
-        letter-spacing: 0.02em;
-        }
-    
 
-    .section-feature {}
+    .section-feature {
+        padding: 120px 0
+    }
 
     .title-feature {
         letter-spacing: 0.02em;
-    }
 
-    .feature-list {}
+    }
+    .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        border: 0;
+    }
+    .feature-list {
+        display: flex;
+        gap: 24px;
+    }
 
     .feature-item {
         line-height: 24px;
+        width: calc((100% - 72px) / 4);
     }
 
     .feature-item-title {
@@ -164,6 +204,7 @@
         font-size: 20px;
         letter-spacing: 0.02em;
         color: #2e2f42;
+        margin-bottom: 8px;
     }
 
     .feature-item-description {
@@ -185,13 +226,20 @@
         color: #2e2f42;
     }
 
-    .team-list {}
+    .team-list {
+        padding: 120px 0;
+        display: flex;
+        gap: 24px;
+    }
 
     .team-items {
         background-color: #FFFFFF;
+        border-radius: 0px 0px 4px 4px;
     }
 
-    .team-items-image {}
+    .team-items-image {
+        width: calc((100% - 72px) / 4);
+    }
 
     .team-items-title {
         font-weight: 500;
@@ -199,16 +247,27 @@
         line-height: 1.2;
         letter-spacing: 0.02em;
         color: #2e2f42;
-
+        margin-bottom: 72px;
+        text-align: center;
+        margin-bottom: 8px;
     }
 
     .team-items-role {
         line-height: 1.5;
         letter-spacing: 0.02em;
         color: #434455;
+        text-align: center;
     }
 
-    .section-portfolio {}
+    .team-info {
+        padding: 32px 0;
+
+    }
+
+    .section-portfolio {
+        padding-top: 120px;
+        padding-bottom: 120px;
+    }
 
     .title-portfolio {
         font-size: 36px;
@@ -217,9 +276,16 @@
         letter-spacing: 0.02em;
         text-transform: capitalize;
         color: #2e2f42;
+        margin-bottom: 72px;
     }
 
-    .portfolio-list {}
+    .portfolio-list {
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 24px;
+        row-gap: 48px;
+        width: calc((100% - 48px) / 3);
+    }
 
     .portfolio-items-image {}
 
@@ -246,7 +312,20 @@
         letter-spacing: -0.03em;
         line-height: 1.17;
         text-transform: uppercase;
-        letter-spacing: 0.03em
+        letter-spacing: 0.03em;
+        padding: 100px 0;
+    }
+    .footer-logo {
+        font-family: 'Raleway', sans-serif;
+        font-weight: 700;
+        color: #4D5AE5;
+        font-size: 18px;
+        letter-spacing: 0.03em;
+        line-height: 1.17;
+        text-transform: uppercase;
+        margin-right: 76px;
+        display: inline-block;
+        margin-bottom: 16px;
     }
 
     .footer-logo-part {
@@ -264,5 +343,6 @@
         line-height: 1.5;
         color: #F4F4FD;
         letter-spacing: 0.02em;
+        max-width: 264px;
     }
     
